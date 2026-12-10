@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5%;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 80px;
+    width: 100%;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #102A5E;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FE7818;
+}
+
+/* Username */
+.username {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #102A5E;
+    color: #FFFFFF;
+    border: 1px solid #102A5E;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Login and Signup buttons */
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Login */
+.login-btn {
+    color: #102A5E;
+    border: 1px solid #102A5E;
+}
+
+.login-btn:hover {
+    background-color: #102A5E;
+    color: #FFFFFF;
+}
+
+/* Signup */
+.Signup-btn {
+    background-color: #FE7818;
+    color: #FFFFFF;
+    border: 1px solid #FE7818;
+}
+
+.Signup-btn:hover {
+    background-color: #E86508;
+    border-color: #E86508;
+}
+
+/* Responsive Navbar */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .username {
+        padding: 7px 14px;
+    }
+
+    .nav-buttons {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,30 @@
+
+/* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full browser width */
+html, body, #root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Main React application */
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Main application wrapper */
+.App {
+    width: 100%;
+    min-height: 100vh;
+}

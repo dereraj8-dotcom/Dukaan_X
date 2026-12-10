@@ -1,0 +1,26 @@
+[
+  {
+    "fullName": "Raj Dere",
+    "email": "dereraj8@gmail.com",
+    "phoneNumber": "1234567898765",
+    "password": "rajdere",
+    "emailVerified": "N",
+    "createdDateTime": "12/6/2026, 12:43:07 AM"
+  },
+  {
+    "fullName": "Raj Dere",
+    "email": "dereraj6@gmail.com",
+    "phoneNumber": "123456789098765",
+    "password": "dere",
+    "emailVerified": "N",
+    "createdDateTime": "12/6/2026, 5:55:45 PM"
+  },
+  {
+    "fullName": "rasika ",
+    "email": "rasika@gmail.com",
+    "phoneNumber": "9876543184",
+    "password": "rasika",
+    "emailVerified": "N",
+    "createdDateTime": "12/8/2026, 9:21:12 PM"
+  }
+]

@@ -7,6 +7,9 @@ import Cart from "./Cart";
 import Categories from "./Categories";
 import Checkout from "./Checkout";
 import Bill from "./Bill";
+import About from "./About";
+import Contact from "./Contact";
+import OTPVerify from "./OTPVerify";
 
 function AppRoutes(){
     return(
@@ -19,7 +22,10 @@ function AppRoutes(){
                       <Route path="/Checkout" element={<Checkout/>}></Route>
                       <Route path="/Bill" element={<Bill/>}></Route>
             <Route path="/Register" element={<Register/>}></Route>
+            <Route path="/OTPVerify" element={<OTPVerify/>}></Route>
             <Route path="/Login" element={<Login/>}></Route>
+            <Route path="/About" element={<About/>}></Route>
+            <Route path="/Contact" element={<Contact/>}></Route>
         </Routes>
         </>
     );

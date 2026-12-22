@@ -18,11 +18,13 @@ function Navbar({onLinkclick}){
              <li><Link to ="/Products">Products</Link></li>
               <li><Link to ="/Categories">Categories</Link></li>
             <li><Link to ="/Cart">Cart</Link></li>
+            <li><Link to ="/Contact">Contact</Link></li>
+            <li><Link to ="/About">About</Link></li>
         </ul>
 
         <div className="nav-buttons">
             <Link to ="/Login" className="login-btn">Login</Link>
-            <Link to ="/ Register" className="Signup-btn">Signup</Link>
+            <Link to ="/Register" className="Signup-btn">Signup</Link>
         </div>
     </nav>
         

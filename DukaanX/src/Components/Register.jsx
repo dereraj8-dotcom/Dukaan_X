@@ -29,6 +29,7 @@ const registerUser=async(e)=>{
     {
         alert("Your registration is Complete")
         sessionStorage.setItem("email",email);
+        navigate("/OTPVerify");
     }else{
         alert("Unable to Register !!!")
     }

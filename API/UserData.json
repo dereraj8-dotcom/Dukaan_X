@@ -22,5 +22,14 @@
     "password": "rasika",
     "emailVerified": "N",
     "createdDateTime": "12/8/2026, 9:21:12 PM"
+  },
+  {
+    "fullName": "dev ser",
+    "email": "dev@gmail.com",
+    "phoneNumber": "12345678979",
+    "password": "dev12",
+    "emailverified": "Y",
+    "createdDateTime": "12/22/2026, 1:10:03 PM",
+    "otpv": "217958"
   }
 ]
